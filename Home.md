@@ -1,0 +1,1 @@
+This Wiki goes into more detail on how to further customize the DeskKit Android SDK.
